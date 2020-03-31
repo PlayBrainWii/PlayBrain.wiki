@@ -1,1 +1,4 @@
-Thank you for your interest in PlayBrain :)
+Thank you for your interest in PlayBrain.
+
+[Compatibility]()
+[Building]()
