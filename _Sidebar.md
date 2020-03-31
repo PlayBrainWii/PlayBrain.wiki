@@ -2,6 +2,6 @@ Thank you for your interest in PlayBrain.
 
 
 
-[Compatibility]()
+[Compatibility](https://github.com/jbmagination/PlayBrain/wiki/Compatibility)
 
 [Building]()
