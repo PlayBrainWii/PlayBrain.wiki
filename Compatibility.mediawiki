@@ -1,4 +1,8 @@
-This page contains a list of games which have been tested and the known compatibility. The 'Boots' column indicates whether or not the game can be started by the app. A game has a yes in this column if it can reach the title screen. 'Controller Sync' indicates whether or not the controllers appear to work at some level. A yes in this column indicates all control methods of the game seem to work. The 'Gameplay Sync' column indicates whether or not the gameplay is stable. This column is somewhat subjective, but a yes would indicate that all features of the game work as expected when using the app.
+This page contains a list of games which have been tested and the known compatibility. 
+
+* The 'Boots' column indicates whether or not the game can be started by the app. A "Yes" in this column indicates it can reach the title screen. 
+* 'Controller Sync' indicates whether or not the controllers appear to work at some level. A "Yes" in this column indicates all control methods of the game seem to work. 
+* The 'Gameplay Sync' column indicates whether or not the gameplay is stable. This column is somewhat subjective, but a "Yes" would indicate that all features of the game work as expected when using the app.
 
 {| class="wikitable sortable" 
 ! Name !! Title ID & Version !! Boots !! Controller Sync !! Gameplay Sync !! Comments 
