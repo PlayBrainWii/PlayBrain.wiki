@@ -1,4 +1,4 @@
-This page contains a list of games which have been tested and the known compatibility. 
+This page contains a list of games which have been tested, alongside their known compatibility. 
 
 * The 'Boots' column indicates whether or not the game can be started by the app. A "Yes" in this column indicates it can reach the title screen. 
 * 'Controller Sync' indicates whether or not the controllers appear to work at some level. A "Yes" in this column indicates all control methods of the game seem to work. 
