@@ -11,4 +11,4 @@ NetSlug is based off of BrainSlug, a disc patching engine. NetSlug is entirely s
 
 You can find compiled BrainSlug and NetSlug downloads [here](https://github.com/jbmagination/playbrain/releases/tag/slug).
 
-For compilation, see the compilation page [here]().
+~~For compilation, see the compilation page [here]().~~ That page doesn't exist at the moment.
